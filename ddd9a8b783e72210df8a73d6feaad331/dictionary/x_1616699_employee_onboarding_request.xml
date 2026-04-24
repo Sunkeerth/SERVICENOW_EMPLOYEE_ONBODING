@@ -28,4 +28,5 @@
         </element>
         <element attributes="edge_encryption_enabled=true" label="New Hire Name" max_length="50" name="new_hire_name" type="string"/>
     </element>
+    
 </database>
